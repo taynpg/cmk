@@ -1,0 +1,13 @@
+#pragma once
+
+/// 语义化版本号（在 CMakeLists.txt project() 中维护）
+#define CMK_VERSION_NUMBER "@PROJECT_VERSION@"
+
+/// 构建时的 git 分支名（非 git 仓库 / git 不可用时为 "unknown"）
+#define CMK_GIT_BRANCH "@CMK_GIT_BRANCH@"
+
+/// 构建时的 git commit 短哈希（8 位，失败时为 "unknown"）
+#define CMK_GIT_COMMIT "@CMK_GIT_COMMIT@"
+
+/// 组合版本字符串（用于 CLI11 --version 与 --help 标题）
+#define CMK_VERSION_STRING "cmk v" CMK_VERSION_NUMBER " (" CMK_GIT_BRANCH "@" CMK_GIT_COMMIT ")"

@@ -1,0 +1,39 @@
+# Build outputs
+build/
+build-*/
+build-rel/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+Makefile
+build.ninja
+.ninja_deps
+.ninja_log
+
+# cmk runtime caches
+cmk_cache
+cmk_temp
+
+# Editor / tools
+.cache/
+.clice/
+.ccls-cache/
+.vscode/
+.zed/
+.workbuddy/
+
+# 内嵌工程模板中的 .zed 配置需要入库
+!template/demo/.zed/
+!template/demo/.zed/settings.json
+
+# Compiled artifacts
+*.o
+*.obj
+*.a
+*.lib
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.dwo

@@ -1,0 +1,3 @@
+[submodule "stdx"]
+	path = stdx
+	url = https://github.com/taynpg/stdx.git
